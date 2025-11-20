@@ -1,0 +1,3 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    sn.groupeisi.m2gl.config.SqlTestContainersSpringContextCustomizerFactory,sn.\
+    groupeisi.m2gl.config.KafkaTestContainersSpringContextCustomizerFactory
